@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Запчасть для ВАЗ/LADA — ВАЗ Деталь Ульяновск">
+    <title>Товар — ВАЗ Деталь</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="product-page">
+
+<!-- HEADER -->
+<header class="header" id="header">
+    <div class="container">
+        <div class="header__inner">
+            <a href="index.html" class="logo">
+                <div class="logo__icon">
+                    <svg width="38" height="38" viewBox="0 0 38 38" fill="none">
+                        <circle cx="19" cy="19" r="19" fill="#CC1F1F"/>
+                        <circle cx="19" cy="19" r="13" stroke="white" stroke-width="2" fill="none"/>
+                        <circle cx="19" cy="19" r="7" stroke="white" stroke-width="2" fill="none"/>
+                        <circle cx="19" cy="19" r="3" fill="white"/>
+                        <line x1="19" y1="6" x2="19" y2="11" stroke="white" stroke-width="2"/>
+                        <line x1="19" y1="27" x2="19" y2="32" stroke="white" stroke-width="2"/>
+                        <line x1="6" y1="19" x2="11" y2="19" stroke="white" stroke-width="2"/>
+                        <line x1="27" y1="19" x2="32" y2="19" stroke="white" stroke-width="2"/>
+                    </svg>
+                </div>
+                <div class="logo__text">
+                    <span class="logo__name">ВАЗ Деталь</span>
+                    <span class="logo__sub">Запчасти в Ульяновске</span>
+                </div>
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="catalog.html" class="nav__link nav__link--active">Каталог</a></li>
+                    <li><a href="about.html" class="nav__link">О нас</a></li>
+                    <li><a href="shipping.html" class="nav__link">Доставка</a></li>
+                    <li><a href="index.html#reviews" class="nav__link">Отзывы</a></li>
+                    <li><a href="index.html#faq" class="nav__link">Вопросы</a></li>
+                    <li><a href="contact.html" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__right">
+                <a href="tel:+78422000000" class="header__phone">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 012 2.18 2 2 0 014 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                    +7 (8422) 00-00-00
+                </a>
+                <button class="header__cart-btn" id="cartBtn" title="Корзина">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 001.95-1.56l1.65-8.44H5.12"/></svg>
+                    <span class="cart__badge" id="cartCount">0</span>
+                </button>
+                <a href="#" class="btn btn--outline-dark btn--sm">Войти</a>
+                <button class="burger" id="burger" aria-label="Открыть меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<!-- BREADCRUMBS -->
+<div class="ppg-breadcrumbs">
+    <div class="container">
+        <nav class="ppg-breadcrumbs__list" id="prodBreadcrumbs">
+            <a href="index.html">Главная</a>
+            <span class="bc-sep">›</span>
+            <a href="catalog.html">Каталог</a>
+            <span class="bc-sep" id="bcSep2">›</span>
+            <span id="bcCat"></span>
+            <span class="bc-sep" id="bcSep3">›</span>
+            <span id="bcName">Загрузка...</span>
+        </nav>
+    </div>
+</div>
+
+<!-- PRODUCT MAIN -->
+<div class="ppg-main">
+    <div class="container">
+        <div class="ppg-grid" id="ppgGrid">
+
+            <!-- GALLERY -->
+            <div class="ppg-gallery" id="ppgGallery">
+                <div class="ppg-gallery__main" id="ppgGalleryMain">
+                    <div class="ppg-gallery__skeleton"></div>
+                </div>
+            </div>
+
+            <!-- INFO -->
+            <div class="ppg-info" id="ppgInfo">
+                <div class="ppg-info__skeleton">
+                    <div class="skel-line skel-line--sm"></div>
+                    <div class="skel-line skel-line--lg"></div>
+                    <div class="skel-line skel-line--md"></div>
+                    <div class="skel-line skel-line--price"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- TABS -->
+<div class="ppg-tabs-wrap" id="ppgTabsWrap">
+    <div class="ppg-tabs-nav-bar">
+        <div class="container">
+            <div class="ppg-tabs-nav" id="ppgTabsNav"></div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="ppg-tabs-body" id="ppgTabsBody"></div>
+    </div>
+</div>
+
+<!-- RELATED -->
+<section class="ppg-related section--gray" id="ppgRelated" style="display:none">
+    <div class="container">
+        <h2 class="ppg-related__title">Похожие товары</h2>
+        <div class="ppg-related__grid" id="ppgRelatedGrid"></div>
+    </div>
+</section>
+
+<!-- NOT FOUND -->
+<div class="ppg-notfound" id="ppgNotFound" style="display:none">
+    <div class="container">
+        <div class="ppg-nf__inner">
+            <svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#d1d5db" stroke-width="1.5">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <h2>Товар не найден</h2>
+            <p>Возможно, он снят с продажи или перемещён в другую категорию.</p>
+            <a href="catalog.html" class="btn btn--primary btn--lg">Открыть каталог</a>
+        </div>
+    </div>
+</div>
+
+<!-- ONE-CLICK BUY MODAL -->
+<div class="oc-modal" id="ocModal" style="display:none" aria-modal="true">
+    <div class="oc-modal__bg" id="ocModalBg"></div>
+    <div class="oc-modal__dialog">
+        <button class="oc-modal__close" id="ocModalClose" aria-label="Закрыть">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <div class="oc-modal__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#CC1F1F" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 012 2.18 2 2 0 014 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        </div>
+        <h3 class="oc-modal__title">Купить в 1 клик</h3>
+        <p class="oc-modal__sub">Укажите номер телефона — менеджер перезвонит и оформит заказ</p>
+        <div class="oc-modal__product" id="ocProduct"></div>
+        <div class="oc-modal__form" id="ocForm">
+            <div class="cform__group">
+                <label for="ocName">Ваше имя</label>
+                <input type="text" id="ocName" placeholder="Иван Иванов">
+            </div>
+            <div class="cform__group" style="margin-top:12px">
+                <label for="ocPhone">Телефон <span style="color:var(--red)">*</span></label>
+                <input type="tel" id="ocPhone" placeholder="+7 (___) ___-__-__">
+                <span class="cform__err" id="ocPhoneErr"></span>
+            </div>
+            <button class="btn btn--primary btn--full" id="ocSubmit" style="margin-top:16px">
+                Перезвоните мне
+            </button>
+            <p class="cform__privacy" style="margin-top:10px">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a></p>
+        </div>
+        <div class="oc-modal__success" id="ocSuccess" style="display:none">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg>
+            <h4>Заявка принята!</h4>
+            <p>Перезвоним в течение <strong>15 минут</strong></p>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer__top">
+            <div class="footer__brand">
+                <a href="index.html" class="logo logo--light">
+                    <div class="logo__icon"><svg width="38" height="38" viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="19" fill="#CC1F1F"/><circle cx="19" cy="19" r="13" stroke="white" stroke-width="2" fill="none"/><circle cx="19" cy="19" r="7" stroke="white" stroke-width="2" fill="none"/><circle cx="19" cy="19" r="3" fill="white"/><line x1="19" y1="6" x2="19" y2="11" stroke="white" stroke-width="2"/><line x1="19" y1="27" x2="19" y2="32" stroke="white" stroke-width="2"/><line x1="6" y1="19" x2="11" y2="19" stroke="white" stroke-width="2"/><line x1="27" y1="19" x2="32" y2="19" stroke="white" stroke-width="2"/></svg></div>
+                    <div class="logo__text"><span class="logo__name">ВАЗ Деталь</span><span class="logo__sub">Запчасти в Ульяновске</span></div>
+                </a>
+                <p>Надёжный поставщик оригинальных запчастей для автомобилей ВАЗ/LADA. Работаем с 2012 года.</p>
+                <div class="footer__social">
+                    <a href="#" aria-label="VK" class="social-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.862-.523-2.049-1.727-1.033-1.01-1.49-.68-1.49.286v1.284c0 .297-.188.432-1.15.432-1.57 0-3.3-1.004-4.52-2.69-1.833-2.566-2.336-4.48-2.336-4.874 0-.25.158-.48.48-.48h1.744c.344 0 .473.185.608.572.654 1.887 1.76 3.54 2.21 3.54.168 0 .246-.077.246-.503V9.55c-.043-.906-.532-.982-.532-1.305 0-.157.128-.32.332-.32h2.748c.287 0 .389.152.389.478v3.215c0 .285.127.38.207.38.168 0 .311-.095.62-.405 1.186-1.332 2.03-3.387 2.03-3.387.113-.244.3-.467.63-.467h1.744c.524 0 .638.27.524.63-.199 1.01-2.133 3.662-2.133 3.662-.168.27-.23.393 0 .683.168.226.706.673 1.07 1.085.66.74 1.162 1.36 1.298 1.796.138.428-.083.645-.51.645z"/></svg></a>
+                    <a href="#" aria-label="Telegram" class="social-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+                </div>
+            </div>
+            <div class="footer__links">
+                <div class="flinks__col">
+                    <h4>Каталог</h4>
+                    <ul><li><a href="catalog.html?cat=engine">Двигатель и ГРМ</a></li><li><a href="catalog.html?cat=suspension">Подвеска и рулевое</a></li><li><a href="catalog.html?cat=brakes">Тормозная система</a></li><li><a href="catalog.html?cat=electric">Электрооборудование</a></li><li><a href="catalog.html?cat=filters">Фильтры и расходники</a></li></ul>
+                </div>
+                <div class="flinks__col">
+                    <h4>Покупателям</h4>
+                    <ul><li><a href="index.html#process">Как сделать заказ</a></li><li><a href="index.html#delivery">Доставка и оплата</a></li><li><a href="#">Возврат и обмен</a></li><li><a href="#">Гарантия</a></li></ul>
+                </div>
+                <div class="flinks__col">
+                    <h4>Компания</h4>
+                    <ul><li><a href="about.html">О нас</a></li><li><a href="contact.html">Контакты</a></li><li><a href="#">Для юрлиц и ИП</a></li><li><a href="#">Оферта</a></li></ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>© 2025 ВАЗ Деталь. Все права защищены.</p>
+            <div class="footer__pay"><span>МИР</span><span>VISA</span><span>MC</span><span>СБП</span></div>
+        </div>
+    </div>
+</footer>
+
+<!-- CART SIDEBAR -->
+<aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-sidebar__head">
+        <h3>Корзина</h3>
+        <button id="cartClose" aria-label="Закрыть"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="cart-sidebar__body" id="cartItems"><p class="cart-empty">Корзина пуста</p></div>
+    <div class="cart-sidebar__foot" id="cartFoot">
+        <div class="cart-total">Итого: <strong id="cartTotal">0 ₽</strong></div>
+        <a href="#" class="btn btn--primary btn--full">Оформить заказ</a>
+        <a href="contact.html" id="cartOrder" class="btn btn--outline-dark btn--full">Заказать через форму</a>
+    </div>
+</aside>
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<button class="scroll-top" id="scrollTop" aria-label="Наверх">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script src="script.js"></script>
+<script src="product.js"></script>
+</body>
+</html>
